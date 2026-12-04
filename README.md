@@ -58,3 +58,12 @@ npm run web
 ```
 
 ---
+
+## Demo Data Notice
+
+This project currently uses mock data for demonstration purposes.
+
+All displayed information is fictional and is intended to simulate the application's functionality and user experience. No real user data or production backend is currently being used.
+
+The mock data allows users to explore the application's features and navigation flows.
+
