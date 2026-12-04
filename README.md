@@ -4,6 +4,10 @@ LocalConnect is an Expo-powered React Native app for discovering local services 
 
 It is built as a mobile-first experience that connects users to nearby service providers with category filtering, search, and booking flow.
 
+## 🌐 Live Demo
+
+[Access LocalConnect](https://lucazgbrl-localconnect--i5fh81ordw.expo.app/home)
+
 ---
 
 ## 📌 Current Implementation
